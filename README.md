@@ -1,5 +1,5 @@
 Programmation Java @ Et3\
-Polytech Paris-Saclay | 2024-25
+Polytech Paris-Saclay | 2025-26
 ___
 
 # TP2
@@ -15,7 +15,7 @@ L'interface de ce sélecteur de fichier doit contenir :
 
 ---
 
-1. [*Scene Builder*](https://gluonhq.com/products/scene-builder/) est un programme permet de créer des fenêtres JavaFX plus facilement. Suivez ces instructions (https://github.com/polytech-ihm-et3/HowToUseSceneBuilderWithIDE) pour l'installer et le configurer avec votre IDE.
+1. [*Scene Builder*](https://gluonhq.com/products/scene-builder/) est un programme permet de créer des interfaces avec JavaFX plus facilement. Téléchargez [Scene Builder](https://github.com/gluonhq/scenebuilder/releases/) et installez-le.
 
 2. Clonez ce projet et configurez votre IDE de la même manière que le TP1, en suivant les instructions sur https://github.com/polytech-ihm-et3/HowToUseJavaFxWithIDE.
 
@@ -28,7 +28,7 @@ L'interface de ce sélecteur de fichier doit contenir :
    - les fichiers utilisés par le code, qui ne sont pas des fichiers Java sont localisés dans le dossier *src/main/resources/application*, dans lequel il y a un fichier :
      - *window.fxml*, qui contient le graphe de scène de l'application (pour l'instant vide).
 
-3. Éditez le fichier *window.fxml* avec *Scene Builder*. Créez alors votre fenêtre pour qu'elle ressemble au maximum à l'image présentée ci-dessus (Vous pouvez vous aider du tutoriel dans le dossier *slides*).
+3. ouvrez le fichier *window.fxml* avec *Scene Builder*. Créez alors votre fenêtre pour qu'elle ressemble au maximum à l'image présentée ci-dessus (Vous pouvez vous aider du tutoriel dans le dossier *slides*).
 
 4. Ajoutez une classe "*Controller*" à votre projet et déclarez celle-ci comme étant le contrôleur du fichier *fxml*.
 
