@@ -16,9 +16,8 @@ public class Controller {
 	@FXML
 	private Button btnOpen;
 
-	@SuppressWarnings("rawtypes")
 	@FXML
-	private ListView listViewFile;
+	private ListView<String> listViewFile;
 
 	@FXML
 	private ComboBox<String> comboxRep;
@@ -86,7 +85,6 @@ public class Controller {
 	}
 
 	// Mettre à jour la ListView
-	@SuppressWarnings("unchecked")
 	public void majListView(String path) {
 		if (comboxRep.getSelectionModel().getSelectedItem() != null) {
 			// Récupérer les éléments à afficher dans la ListView
